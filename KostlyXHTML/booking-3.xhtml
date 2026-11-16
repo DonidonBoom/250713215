@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="id" lang="id">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Booking Kost Harmoni - Kostly</title>
+<link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+<div class="nav"><div class="in"><a class="logo" href="index.xhtml">Kost<b>ly</b></a><div class="links"><a href="index.xhtml">Home</a><a href="cari.xhtml" class="on">Cari Kost</a><a href="favorit.xhtml">Favorit</a><a href="index.xhtml#tentang">Tentang Kami</a></div><div class="auth"><a class="btn o sm" href="login.xhtml">Login</a><a class="btn sm" href="daftar.xhtml">Daftar</a></div><a class="prof" href="login.xhtml">Profil</a></div></div>
+<div class="in dg bk"><div class="box"><h2>Data Booking</h2><form action="sukses.xhtml" method="get" onsubmit="return konfirmasi(3)"><div class="fm"><div><label for="nm">Nama pengguna</label><input type="text" id="nm" value="Dina Aulia" /></div><div><label for="tl">Nomor telepon</label><input type="text" id="tl" value="0812 3456 7890" /></div><div><label for="tgl">Tanggal check-in (dd/mm/yyyy)</label><input type="text" id="tgl" value="23/11/2026" /></div><div><label for="dur">Durasi sewa</label><select id="dur" onchange="hitung()"><option value="1">1 bulan</option><option value="3">3 bulan</option><option value="6" selected="selected">6 bulan</option><option value="12">12 bulan</option></select></div></div><button type="submit" class="btn ac w">Konfirmasi Booking</button></form></div><div class="box"><div class="rm2"><div class="room c3"></div></div><h3>Kost Harmoni</h3><p class="mut">Dago, Bandung</p><div class="row"><span id="lbl">Sewa 6 bulan</span><span id="sw" title="1500000">Rp 9.000.000</span></div><div class="row"><span>Biaya layanan</span><span>Rp 50.000</span></div><div class="row tot"><span>Total pembayaran</span><span id="tot">Rp 9.050.000</span></div></div></div>
+<script type="text/javascript" src="app.js"></script>
+</body>
+</html>
